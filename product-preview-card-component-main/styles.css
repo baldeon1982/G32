@@ -1,0 +1,58 @@
+body{
+    background-color: hsl(30, 38%, 92%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#card{
+    background-color: white;
+    width: 600px;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    
+}
+#cardDescription{
+    padding: 2em;
+    
+}
+p{
+    color: hsl(228, 12%, 48%);
+}
+#cardPrice{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+#newPrice{
+    font-size: 30px;
+    color: hsl(158, 36%, 37%);
+    font-weight: bold;
+}
+#oldPrice{
+    font-size: 14px;
+    color: hsl(228, 12%, 48%);
+}
+#category{
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+#productDescription{
+    line-height: 1.4;
+}
+button{
+    background-color: hsl(158, 36%, 37%);
+    width: 100%;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+button:hover{
+    background-color: hsl(158, 42%, 18%);
+}

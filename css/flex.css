@@ -1,0 +1,31 @@
+#padre{
+    background-color: skyblue;
+    height: 300px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+
+}
+
+.hijo{
+    background-color: blue;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0px 4px 10px red  ;
+}
+/*
+.hijo:nth-child(1){
+    align-self: start;
+    background-color: red;
+}
+.hijo:nth-child(4){
+    background-color: black;
+    align-self: end;
+}
+*/
+@media(width < 900px) {
+    .hijo{
+        background-color: aqua;
+    }
+}

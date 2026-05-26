@@ -1,0 +1,25 @@
+p{
+            /* para cambiar color de texto*/
+            color: red;
+            /* para cambiar de fondo*/
+            background-color: violet;
+            font-size: 30px;
+            font-weight: bold;
+            font-style: italic;
+            font-family: 'Candara';
+            text-align: justify;
+            width: 500px;
+            height: fit-content;
+            padding: 30px;
+            margin-bottom: 10px;
+            border: 10px solid black;
+            box-sizing: border-box;
+        }
+
+         #unico{
+            /* para cambiar color de texto*/
+            color: blue;
+            /* para cambiar de fondo*/
+            background-color: blanchedalmond;
+            font-size: 15px;
+        }
